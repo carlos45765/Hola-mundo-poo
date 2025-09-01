@@ -1,0 +1,17 @@
+# Definimos una clase llamada Saludo
+class Saludo:
+    #crear un objeto de la clase
+    def __init__(self, mensaje):
+        self.mensaje = mensaje
+
+    # Definimos un método para mostrar el mensaje
+    def mostrar(self):
+        # Usamos print para imprimir el mensaje guardado
+        print(self.mensaje)
+
+
+# Creamos un objeto de la clase Saludo, pasándole el mensaje "hola mundo"
+saludo = Saludo("hola mundo")
+
+# Llamamos al método mostrar del objeto para imprimir el mensaje en pantalla
+saludo.mostrar()
